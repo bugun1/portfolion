@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description"
+  content="Elyor Olimov — Full-Stack Dasturchi portfoliosi. Zamonaviy veb ilovalar, ijodiy yechimlar.">
+<title>Elyor Olimov — Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-logo">EO.</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">Men haqimda</a></li>
+      <li><a href="#skills">Ko'nikmalar</a></li>
+      <li><a href="#projects">Loyihalar</a></li>
+      <li><a href="#experience">Tajriba</a></li>
+      <li><a href="#certificates">Sertifikatlar</a></li>
+      <li><a href="#contact">Aloqa</a></li>
+    </ul>
+    <button class="nav-cta" onclick="location.href='#contact'">Bog'lanish</button>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-orb orb1"></div>
+    <div class="hero-bg-orb orb2"></div>
+    <div class="hero-bg-orb orb3"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge"><span class="dot"></span> Ishga tayyor</div>
+        <h1 class="hero-title">
+          Salom, men <span class="gradient">Elyor</span><br>Olimov
+        </h1>
+        <p class="hero-subtitle">
+          Full-Stack Dasturchi — zamonaviy, tezkor va chiroyli veb tajribalar yarataman. G'oyalarni nafis raqamli
+          yechimlarga aylantiraman.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn-primary" onclick="location.href='#projects'">Loyihalarni ko'rish</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3 id="statProjects">0+</h3>
+            <p>Loyihalar</p>
+          </div>
+          <div class="stat-item">
+            <h3 id="statExperience">0+</h3>
+            <p>Yillik tajriba</p>
+          </div>
+          <div class="stat-item">
+            <h3 id="statClients">0+</h3>
+            <p>Mamnun mijozlar</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-header reveal">
+      <span class="section-label">Men haqimda</span>
+      <h2 class="section-title">Ishqiboz <span class="gradient">Dasturchi</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>Salom! Men <strong>Elyor Olimov</strong> — innovatsion raqamli tajribalar yaratishga ishtiyoqli Full-Stack
+          Dasturchiman. Zamonaviy, chiroyli va funktsional veb ilovalar yaratishga ixtisoslashganman.</p>
+        <p>Men eng yangi texnologiyalar bilan ishlashni va doimo yangi ko'nikmalarni o'rganishni yaxshi ko'raman. Mening
+          maqsadim — haqiqiy ta'sir ko'rsatadigan toza va samarali kod yetkazish.</p>
+        <p>Dasturlash bilan band bo'lmagan paytlarimda yangi texnologiyalarni o'rganaman, ochiq kodli loyihalarga hissa
+          qo'shaman yoki bilimlarimni dasturchilar jamoasi bilan bo'lishaman.</p>
+      </div>
+      <div class="about-cards reveal">
+        <div class="about-card">
+          <div class="icon">🎨</div>
+          <h4>UI/UX Dizayn</h4>
+          <p>Chiroyli, qulay interfeyslar</p>
+        </div>
+        <div class="about-card">
+          <div class="icon">⚡</div>
+          <h4>Tezkorlik</h4>
+          <p>Tez va optimallashtirilgan ilovalar</p>
+        </div>
+        <div class="about-card">
+          <div class="icon">📱</div>
+          <h4>Moslashuvchan</h4>
+          <p>Har qanday qurilmada ishlaydi</p>
+        </div>
+        <div class="about-card">
+          <div class="icon">🔒</div>
+          <h4>Xavfsizlik</h4>
+          <p>Xavfsiz va ishonchli kod</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" style="background:var(--bg-secondary)">
+    <div class="section-header reveal">
+      <span class="section-label">Ko'nikmalar</span>
+      <h2 class="section-title">Mening <span class="gradient">Texnologiyalarim</span></h2>
+    </div>
+    <div class="skills-container">
+      <div class="skill-category reveal">
+        <h3>Frontend</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">TypeScript</span>
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Next.js</span>
+          <span class="skill-tag">Vue.js</span>
+          <span class="skill-tag">Tailwind CSS</span>
+        </div>
+      </div>
+      <div class="skill-category reveal">
+        <h3>Backend</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Express</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Django</span>
+          <span class="skill-tag">PostgreSQL</span>
+          <span class="skill-tag">MongoDB</span>
+          <span class="skill-tag">REST API</span>
+        </div>
+      </div>
+      <div class="skill-category reveal">
+        <h3>Asboblar va Boshqalar</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">Figma</span>
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">Linux</span>
+          <span class="skill-tag">Firebase</span>
+          <span class="skill-tag">Vercel</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-header reveal">
+      <span class="section-label">Portfolio</span>
+      <h2 class="section-title">Asosiy <span class="gradient">Loyihalar</span></h2>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div class="project-thumb" style="display:flex;align-items:center;justify-content:center;font-size:3rem;">🛒
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+          <h3>Elektron do'kon platformasi</h3>
+          <p>To'lov integratsiyasi, foydalanuvchi autentifikatsiyasi va admin paneli bilan to'liq onlayn do'kon.</p>
+          <div class="project-links">
+            <a href="#" class="link-demo">Jonli ko'rish</a>
+            <a href="#" class="link-code">Manba kodi</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-thumb" style="display:flex;align-items:center;justify-content:center;font-size:3rem;">💬
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span>Next.js</span><span>Socket.io</span><span>PostgreSQL</span></div>
+          <h3>Real-Time Chat Ilovasi</h3>
+          <p>Real-time yangilanishlar, fayl almashish va guruh suhbatlari bilan xabar almashish platformasi.</p>
+          <div class="project-links">
+            <a href="#" class="link-demo">Jonli ko'rish</a>
+            <a href="#" class="link-code">Manba kodi</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-thumb" style="display:flex;align-items:center;justify-content:center;font-size:3rem;">📊
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span>Vue.js</span><span>D3.js</span><span>Python</span></div>
+          <h3>Analitika paneli</h3>
+          <p>Real-time diagrammalar va hisobot vositalari bilan interaktiv ma'lumotlar vizualizatsiya paneli.</p>
+          <div class="project-links">
+            <a href="#" class="link-demo">Jonli ko'rish</a>
+            <a href="#" class="link-code">Manba kodi</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" style="background:var(--bg-secondary)">
+    <div class="section-header reveal">
+      <span class="section-label">Tajriba</span>
+      <h2 class="section-title">Ish <span class="gradient">Tarixi</span></h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <h3>Full-Stack Dasturchi</h3>
+        <span class="company">Frilanser</span>
+        <p class="date">2025-yil 5-sentabrdan — Hozirgi kungacha</p>
+        <p>Butun dunyo bo'ylab mijozlar uchun maxsus veb ilovalar yaratish. React, Node.js va zamonaviy veb
+          texnologiyalarga ixtisoslashgan.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <h3>Frontend Dasturchi</h3>
+        <span class="company">IT Kompaniya</span>
+        <p class="date">2025</p>
+        <p>Moslashuvchan veb interfeyslar ishlab chiqish va ilova samaradorligini 40% ga oshirish. Turli jamoalar bilan
+          hamkorlik.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <h3>Junior Dasturchi</h3>
+        <span class="company">Startap</span>
+        <p class="date">2025</p>
+        <p>JavaScript va Python yordamida veb ilovalar yaratish orqali kasbiy yo'limni boshladim. Agile
+          metodologiyalarini o'rgandim.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates">
+    <div class="section-header reveal">
+      <span class="section-label">Sertifikatlar</span>
+      <h2 class="section-title">Mening <span class="gradient">Sertifikatlarim</span></h2>
+    </div>
+    <div class="certificates-grid">
+      <!-- Certificate 1 -->
+      <div class="cert-card reveal">
+        <div class="cert-status-badge earned">Olindi</div>
+        <div class="cert-icon">🌐</div>
+        <div class="cert-info">
+          <h3>Full-Stack Web Development</h3>
+          <p class="cert-issuer">freeCodeCamp</p>
+          <p class="cert-date">Sentabr 2025</p>
+        </div>
+      </div>
+      <!-- Certificate 2 -->
+      <div class="cert-card reveal">
+        <div class="cert-status-badge earned">Olindi</div>
+        <div class="cert-icon">⚛️</div>
+        <div class="cert-info">
+          <h3>React Developer Certificate</h3>
+          <p class="cert-issuer">Meta (Coursera)</p>
+          <p class="cert-date">Noyabr 2025</p>
+        </div>
+      </div>
+      <!-- Certificate 3 -->
+      <div class="cert-card reveal">
+        <div class="cert-status-badge earned">Olindi</div>
+        <div class="cert-icon">🐍</div>
+        <div class="cert-info">
+          <h3>Python for Everybody</h3>
+          <p class="cert-issuer">University of Michigan (Coursera)</p>
+          <p class="cert-date">Yanvar 2026</p>
+        </div>
+      </div>
+      <!-- Certificate 4 -->
+      <div class="cert-card reveal">
+        <div class="cert-status-badge earned">Olindi</div>
+        <div class="cert-icon">🗄️</div>
+        <div class="cert-info">
+          <h3>SQL & Database Management</h3>
+          <p class="cert-issuer">Oracle Academy</p>
+          <p class="cert-date">Mart 2026</p>
+        </div>
+      </div>
+      <!-- Certificate 5 -->
+      <div class="cert-card reveal">
+        <div class="cert-status-badge earned">Olindi</div>
+        <div class="cert-icon">🟢</div>
+        <div class="cert-info">
+          <h3>Node.js Backend Development</h3>
+          <p class="cert-issuer">Udemy</p>
+          <p class="cert-date">May 2026</p>
+        </div>
+      </div>
+      <!-- Certificate 6 -->
+      <div class="cert-card reveal">
+        <div class="cert-status-badge earned">Olindi</div>
+        <div class="cert-icon">🔀</div>
+        <div class="cert-info">
+          <h3>Git & GitHub Professional</h3>
+          <p class="cert-issuer">LinkedIn Learning</p>
+          <p class="cert-date">Oktyabr 2025</p>
+        </div>
+      </div>
+      <!-- Certificate 7 -->
+      <div class="cert-card reveal">
+        <div class="cert-status-badge earned">Olindi</div>
+        <div class="cert-icon">📘</div>
+        <div class="cert-info">
+          <h3>TypeScript Mastery</h3>
+          <p class="cert-issuer">Udemy</p>
+          <p class="cert-date">Dekabr 2025</p>
+        </div>
+      </div>
+      <!-- Certificate 8 -->
+      <div class="cert-card reveal">
+        <div class="cert-status-badge earned">Olindi</div>
+        <div class="cert-icon">🐳</div>
+        <div class="cert-info">
+          <h3>Docker & Containerization</h3>
+          <p class="cert-issuer">Pluralsight</p>
+          <p class="cert-date">Fevral 2026</p>
+        </div>
+      </div>
+      <!-- Certificate 9 -->
+      <div class="cert-card reveal">
+        <div class="cert-status-badge earned">Olindi</div>
+        <div class="cert-icon">☁️</div>
+        <div class="cert-info">
+          <h3>AWS Cloud Practitioner</h3>
+          <p class="cert-issuer">Amazon Web Services</p>
+          <p class="cert-date">Aprel 2026</p>
+        </div>
+      </div>
+      <!-- Certificate 10 -->
+      <div class="cert-card reveal">
+        <div class="cert-status-badge earned">Olindi</div>
+        <div class="cert-icon">🎨</div>
+        <div class="cert-info">
+          <h3>Figma UI/UX Design</h3>
+          <p class="cert-issuer">Google (Coursera)</p>
+          <p class="cert-date">Iyun 2026</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-header reveal">
+      <span class="section-label">Aloqa</span>
+      <h2 class="section-title">Men bilan <span class="gradient">Bog'laning</span></h2>
+    </div>
+    <div class="contact-container reveal">
+      <p>Loyihangiz bormi yoki shunchaki salom aytmoqchimisiz? Sizdan xabar kutaman!</p>
+      <form class="contact-form" onsubmit="event.preventDefault();alert('Xabar yuborildi! Rahmat.')">
+        <div class="form-group"><input type="text" placeholder="Ismingiz" required></div>
+        <div class="form-group"><input type="email" placeholder="Elektron pochtangiz" required></div>
+        <div class="form-group"><textarea rows="5" placeholder="Xabaringiz" required></textarea></div>
+        <button type="submit" class="btn-primary">Xabar yuborish <i class="fas fa-paper-plane"
+            style="margin-left:8px"></i></button>
+      </form>
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-link" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Elyor Olimov. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
